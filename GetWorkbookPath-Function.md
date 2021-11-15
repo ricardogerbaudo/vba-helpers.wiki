@@ -1,0 +1,1 @@
+The `GetWorkbookPath `function returns the physical path of a `Workbook`. It's a replacement for `Workbook.Path` property since it returns an URL instead of the physical path if the `Workbook` is saved in a folder that is synced with services like OneDrive, SharePoint or Microsoft Teams.
